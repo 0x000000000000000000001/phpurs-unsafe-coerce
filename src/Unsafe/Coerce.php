@@ -1,8 +1,7 @@
 <?php
+declare(strict_types=1);
 
-$unsafeCoerce = function ($x) {
+function unsafeCoerce(mixed $x): mixed
+{
     return $x;
-};
-
-$exports['unsafeCoerce'] = $unsafeCoerce;
-return $exports;
+}
